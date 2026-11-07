@@ -51,7 +51,7 @@ Les clients génèrent des données avec chaque canal à portée de main comme i
 
 Le profil client intégré d’Adobe Campaign permet aux marketeurs de capturer et de gérer ces données à grande échelle, depuis les attributs de profil tels que les détails démographiques, l’« adresse », le « genre », etc. jusqu’aux données d’interaction, l’« ouverture d’un message », le « clic sur un e-mail », la « visite d’un site web », en passant par les données de conversion et même les données hors ligne.
 
->[!VIDEO](https://video.tv.adobe.com/v/23629?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507727?captions=fre_fr&quality=12&learn=on){transcript=true}
 
 ## Création et mise à jour du profil client {#customer-profile-creation-and-update}
 
@@ -63,5 +63,5 @@ Une fois que vous avez compris les profils, vous êtes prêt à effectuer une se
 
 Remarque : cette vidéo a été enregistrée dans Adobe Campaign Classic V6. Les fonctionnalités sont exactement les mêmes, mais les icônes de workflow ont changé.
 
->[!VIDEO](https://video.tv.adobe.com/v/23635?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507872?captions=fre_fr&quality=12&learn=on){transcript=true}
 
